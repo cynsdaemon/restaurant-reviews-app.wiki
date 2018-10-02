@@ -9,4 +9,4 @@ This is a quick troubleshooting guide for ~~future me~~ Restaurant Reviews App. 
 3. Clear your browser's cache or do a [hard fresh](https://refreshyourcache.com/en/cache/) for the browser tab.
 
 ## Scenario 2 - The web browser is serving an old file aka "the phantom file"
-4. When making file changes, **disable the cache** for the app in the web browser's dev tools.
+4. When making file changes, **disable the cache** for the app in the web browser's dev tools. Then see step #3 above.
